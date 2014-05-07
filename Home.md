@@ -19,6 +19,7 @@ Class Structure
 * MindTouch
     * MindTouch\ApiClient
         * [[ApiPlug]]
+        * [[ApiResult]]
 
 Knowledge as a Service (KaaS) Examples
 --------------------------------------
