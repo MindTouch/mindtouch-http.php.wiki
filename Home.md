@@ -1,0 +1,16 @@
+Prerequisites
+-------------
+MindTouch API PHP Client requires at least **PHP 5.3.x** to run. In addition, the test suite requires **PHPUnit 3.7.x**. Both these dependencies are handled by [Composer](https://getcomposer.org/).
+
+```json
+{
+    "require": {
+        "mindtouch/mindTouch-api-php-client": "dev-master"
+    }
+}
+```
+
+Further Documentation
+---------------------
+ * [MindTouch REST API](http://success.mindtouch.com/Documentation/Integration/API)
+ * [[PHP Class Structure]]
