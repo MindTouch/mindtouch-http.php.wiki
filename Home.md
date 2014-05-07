@@ -10,7 +10,13 @@ MindTouch API PHP Client requires at least **PHP 5.3.x** to run. In addition, th
 }
 ```
 
+Structure
+---------
+* MindTouch
+    * MindTouch\ApiClient
+        * [[ApiPlug]]
+        * [[ApiResult]]
+
 Further Documentation
 ---------------------
  * [MindTouch REST API](http://success.mindtouch.com/Documentation/Integration/API)
- * [[PHP Class Structure]]
