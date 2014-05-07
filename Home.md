@@ -15,7 +15,6 @@ Structure
 * MindTouch
     * MindTouch\ApiClient
         * [[ApiPlug]]
-        * [[ApiResult]]
 
 Further Documentation
 ---------------------
