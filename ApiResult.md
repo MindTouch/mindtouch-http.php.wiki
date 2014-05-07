@@ -36,43 +36,74 @@ int ApiResult::getStatus(int $return)
 * $return **int** - fallback status code if status code does not exist
 
 ### getUri()
-```
+```php
 string ApiResult::getUri(string $return)
 ```
 Get request URI
 * $return **string**
 
 ### isCurlError()
-```
+```php
 bool ApiResult::isCurlError()
 ```
 If there was a connection problem or internal curl error this will be true
 
 ### is()
-```
+```php
 bool ApiResult::is(int $status)
 ```
 Does status code match?
 * $status **int**
 
 ### isSuccess()
-```
+```php
 bool ApiResult::isSuccess()
 ```
 Status code is within the HTTP 200-300 range
 
 ### getXml()
-```
+```php
 string ApiResult::getXml(string $key)
 ```
-* $key **string** - root node to get xml document
+Get result XML node
+* $key **string** - xml node
+
+### getVal()
+```php
+mixed ApiResult::getVal($key, $default)
+```
+Get a single value from the result
+* $key **string** 
+* $default **mixed** - fallback value if key does not exist in result
+
+### getAll()
+
+```php
+array|null ApiResult::getAll($key, $default)
+```
+Get a collection from the result
+* $key **string**
+* $default **mixed** - fallback value if key does not exist in result
+
+### toXml()
+```php
+string ApiResult::toXml(string $outer)
+```
+Output entire result array as XML
+* $outer **string** - optional output tag, used for recursion
+
+### toArray()
+```php
+array ApiResult::toArray()
+```
+Accessor for the array
 
 ### getError()
-```
+```php
 array|string|null ApiResult::getError()
 ```
 
 ### handleResponse()
-```
+```php
 bool ApiResult::handleResponse()
 ```
