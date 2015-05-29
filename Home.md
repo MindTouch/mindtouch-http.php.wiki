@@ -40,7 +40,7 @@ $pages = $Result->getAll('body/page');
 ```
 
 ### Access a Page
-* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/Knowledge_as_a_Service_KaaS#Access_a_Page)
+* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/01_MindTouch_API_Best_Practices/Best_Practices%3A__Knowledge_as_a_Service_KaaS#Access_a_Page)
 ```php
 $ApiPlug = ApiPlug::newPlug('https://mysite.mindtouch.com/@api/deki');
 $PagesPlug = $ApiPlug->at('pages')->with('include', 'contents');
@@ -53,7 +53,7 @@ $content = $Result->getVal('body/page/contents/body');
 ```
 
 ### List all Tags
-* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/Knowledge_as_a_Service_KaaS#List_all_Tags)
+* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/01_MindTouch_API_Best_Practices/Best_Practices%3A__Knowledge_as_a_Service_KaaS#List_all_Tags)
 ```php
 $ApiPlug = ApiPlug::newPlug('https://mysite.mindtouch.com/@api/deki');
 
@@ -65,7 +65,7 @@ $tags = $Result->getAll('body/tags/tag');
 ```
 
 ### List Pages with a Tag
-* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/Knowledge_as_a_Service_KaaS#List_Pages_with_a_Tag)
+* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/01_MindTouch_API_Best_Practices/Best_Practices%3A__Knowledge_as_a_Service_KaaS#List_Pages_with_a_Tag)
 ```php
 $ApiPlug = ApiPlug::newPlug('https://mysite.mindtouch.com/@api/deki');
 $TagsPlug = $ApiPlug->at('site', 'tags');
@@ -78,7 +78,7 @@ $tags = $Result->getAll('body/tag/page');
 ```
 
 ### List SubPages
-* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/Knowledge_as_a_Service_KaaS#List_SubPages)
+* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/01_MindTouch_API_Best_Practices/Best_Practices%3A__Knowledge_as_a_Service_KaaS#List_SubPages)
 ```php
 $ApiPlug = ApiPlug::newPlug('https://mysite.mindtouch.com/@api/deki');
 $PagesPlug = $ApiPlug->at('pages');
@@ -91,7 +91,7 @@ $pages = $Result->getAll('body/subpages/page.subpage');
 ```
 
 ### List Files
-* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/Knowledge_as_a_Service_KaaS#List_Files)
+* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/01_MindTouch_API_Best_Practices/Best_Practices%3A__Knowledge_as_a_Service_KaaS#List_Files)
 ```php
 $ApiPlug = ApiPlug::newPlug('https://mysite.mindtouch.com/@api/deki');
 $PagesPlug = $ApiPlug->at('pages');
@@ -104,7 +104,7 @@ $files = $Result->getAll('body/files/file');
 ```
 
 ### List Tags
-* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/Knowledge_as_a_Service_KaaS#List_Tags)
+* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/01_MindTouch_API_Best_Practices/Best_Practices%3A__Knowledge_as_a_Service_KaaS#List_Tags)
 ```php
 $ApiPlug = ApiPlug::newPlug('https://mysite.mindtouch.com/@api/deki');
 $PagesPlug = $ApiPlug->at('pages');
