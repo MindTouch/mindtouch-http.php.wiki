@@ -23,10 +23,10 @@ Class Structure
 
 Knowledge as a Service (KaaS) Examples
 --------------------------------------
-While the MindTouch API can be used to access or automate all features of the MindTouch platform, there are a handful of particularly useful API requests available for accessing knowledge from a MindTouch site. MindTouch refers to these API's as KaaS, or [Knowledge as a Service](http://success.mindtouch.com/Documentation/Integration/API/Knowledge_as_a_Service_KaaS).
+While the MindTouch API can be used to access or automate all features of the MindTouch platform, there are a handful of particularly useful API requests available for accessing knowledge from a MindTouch site. MindTouch refers to these API's as KaaS, or [Knowledge as a Service](http://success.mindtouch.com/Documentation/Integration/API/01_MindTouch_API_Best_Practices/Best_Practices%3A__Knowledge_as_a_Service_KaaS).
 
 ### Search
-* [Documentation](http://success.mindtouch.com/Documentation/Integration/01_GeniusLink/GeniusLink_Search/GeniusSearch_Developer_Documentation)
+* [Documentation](http://success.mindtouch.com/Documentation/Integration/API/01_MindTouch_API_Best_Practices/Best_Practices%3A__Knowledge_as_a_Service_KaaS#Search)
 ```php
 <?php
 $ApiPlug = ApiPlug::newPlug('https://mysite.mindtouch.com/@api/deki');
