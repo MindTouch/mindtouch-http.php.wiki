@@ -30,7 +30,7 @@ While the MindTouch API can be used to access or automate all features of the Mi
 ```php
 <?php
 $ApiPlug = ApiPlug::newPlug('https://mysite.mindtouch.com/@api/deki');
-$SearchPlug = $Plug->at('site', 'search');
+$SearchPlug = $Plug->at('site', 'query');
 
 // request resources that match "sso"
 $Result = $SearchPlug->with('q', 'sso')->with('limit', 1)->get();
