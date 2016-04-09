@@ -1,28 +1,43 @@
-Overview
---------
-The MindTouch API PHP Client is a PHP library for interacting with the [MindTouch REST API](http://success.mindtouch.com/Documentation/Integration/API).
+# MindTouch HTTP
+A PHP library for interacting with the [MindTouch REST API](http://success.mindtouch.com/Documentation/Integration/API).
 
-Prerequisites
--------------
-MindTouch API PHP Client requires at least **PHP 5.3.x** to run. In addition, the test suite requires **PHPUnit 3.7.x**. Both these dependencies are handled by [Composer](https://getcomposer.org/). Add mindtouch/mindtouch-api-php-client to your project's composer.json:
+[![travis-ci.org](https://travis-ci.org/MindTouch/mindtouch-http.php.svg?branch=master)](https://travis-ci.org/MindTouch/mindtouch-http.php)
+[![codecov.io](https://codecov.io/github/MindTouch/mindtouch-http.php/coverage.svg?branch=master)](https://codecov.io/github/MindTouch/mindtouch-http.php?branch=master)
+[![Latest Stable Version](https://poser.pugx.org/mindtouch/mindtouch-http/version.svg)](https://packagist.org/packages/mindtouch/mindtouch-http)
 
+## Support
+This library is provided for and supported by the open source community. Supported MindTouch site owners may file bug reports via [GitHub](https://github.com/MindTouch/mindtouch-http.php/issues), but support plans do not cover the usage of this library.
+
+## Requirements
+* PHP 5.4+
+
+## Installation
+Use [Composer](https://getcomposer.org/). There are two ways to add this library to your project.
+
+From the composer CLI:
+```sh
+$ ./composer.phar require mindtouch/mindtouch-http
+```
+
+Or add mindtouch/mindtouch-http to your project's composer.json:
 ```json
 {
     "require": {
-        "mindtouch/mindTouch-api-php-client": "dev-master"
+        "mindtouch/mindtouch-http": "dev-master"
     }
 }
 ```
+"dev-master" is the master development branch. If you are using tis library in a production environment, it is advised that you use a stable release.
 
-Class Structure
----------
+Assuming you have setup Composer's autoloader, the library can be found in the MindTouch\Http\ namespace.
+
+## Class Structure
 * MindTouch
-    * MindTouch\ApiClient
+    * MindTouch\Http
         * [[ApiPlug]]
         * [[ApiResult]]
 
-Knowledge as a Service (KaaS) Examples
---------------------------------------
+## Knowledge as a Service (KaaS) Examples
 While the MindTouch API can be used to access or automate all features of the MindTouch platform, there are a handful of particularly useful API requests available for accessing knowledge from a MindTouch site. MindTouch refers to these API's as KaaS, or [Knowledge as a Service](http://success.mindtouch.com/Documentation/Integration/API/01_MindTouch_API_Best_Practices/Best_Practices%3A__Knowledge_as_a_Service_KaaS).
 
 ### Search
